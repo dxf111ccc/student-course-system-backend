@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: student-course-system-backend
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: JAVA_TOOL_OPTIONS
+        value: -Dfile.encoding=UTF-8
+      - key: SERVER_PORT
+        value: 8080
